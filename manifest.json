@@ -1,0 +1,22 @@
+{
+    "manifest_version": 3,
+    "name": "X-Translator",
+    "version": "1.0.0",
+    "action": {
+        "default_popup": "index.html"
+    },
+    "content_scripts": [
+        {
+            "js": [
+                "src/content.tsx"
+            ],
+            "matches": [
+                "https://twitter.com/*",
+                "https://x.com/*"
+            ]
+        }
+    ],
+    "permissions": [
+        "storage"
+    ]
+}
